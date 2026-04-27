@@ -1,0 +1,151 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-yaml-libyaml:perl-yaml-libyaml:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "gcc",
+      "libyaml >= 0.2.4",
+      "libyaml-devel >= 0.2.4",
+      "make",
+      "perl",
+      "perl(B)",
+      "perl(B::Deparse)",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(Data::Dumper)",
+      "perl(Devel::Peek)",
+      "perl(Encode)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::Find)",
+      "perl(File::Path)",
+      "perl(Filter::Util::Call)",
+      "perl(FindBin)",
+      "perl(IO::File)",
+      "perl(IO::Pipe)",
+      "perl(Scalar::Util)",
+      "perl(Test::Builder)",
+      "perl(Test::More) >= 0.90",
+      "perl(Tie::Array)",
+      "perl(Tie::Hash)",
+      "perl(XSLoader)",
+      "perl(base)",
+      "perl(blib)",
+      "perl(constant)",
+      "perl(experimental)",
+      "perl(if)",
+      "perl(lib)",
+      "perl(strict)",
+      "perl(utf8)",
+      "perl(warnings)",
+      "perl-devel",
+      "sed"
+    ],
+    "Requires": [
+      "libyaml >= 0.2.4",
+      "perl(B::Deparse)",
+      "perl-Test-Harness",
+      "perl-YAML-LibYAML = 1:0.904.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-YAML-LibYAML@0.904.0-1?epoch=1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "8fac73e17893253d23c4d231e5637bb1f3c5354a0034f162e393a7c5dc698229",
+  "metadata_format": 2,
+  "package_dir": "perl-YAML-LibYAML",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-YAML-LibYAML.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "YAML-LibYAML-v0.904.0.tar.gz",
+        "gost12": "e26c4e47c230de3e604f6067a43b65fe7946b3be1acb9eb8bde065303995fdc6",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "YAML-LibYAML-v0.904.0.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/YAML/YAML-LibYAML-v0.904.0.tar.gz",
+        "sha256": "b656b0b11a4219c125679e8cbf7436a3f636e833fd63cf322d171dcb7c3eaf3e",
+        "size": 168750,
+        "token": "https://cpan.metacpan.org/modules/by-module/YAML/YAML-LibYAML-v0.904.0.tar.gz",
+        "wanted": "YAML-LibYAML-v0.904.0.tar.gz"
+      },
+      {
+        "dst_name": "YAML-LibYAML-0.79-Unbundled-libyaml.patch",
+        "gost12": "9f0ca0216566ba103431f7846c5478da70d91494c8bdb8c2608af98b23f52b38",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "YAML-LibYAML-0.79-Unbundled-libyaml.patch",
+        "remote_url": null,
+        "sha256": "88430674ba93dcb14d6afb767a789d031046c3ea1fa4a80082567efd81ef5869",
+        "size": 538,
+        "token": "YAML-LibYAML-0.79-Unbundled-libyaml.patch",
+        "wanted": "YAML-LibYAML-0.79-Unbundled-libyaml.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": "1",
+    "evr": "1:0.904.0-1",
+    "gost12": "04dc11f7a352ae5a2a062c65956730c15bf5b2102621bec1a5b02313af307aaa",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-YAML-LibYAML",
+    "preprocessed_sha256": "a2d3f00f1b2c945027ad921f5924a8849c5914b3cd2ccc02a48d7e7a33dbdd35",
+    "release": "1",
+    "sha256": "1eb0053ed3192ba8e2bcb3669c4281563c7aed11f2357ab6b78a018aa6145916",
+    "summary": "Perl YAML serialization using XS and libyaml",
+    "url": "https://metacpan.org/release/YAML-LibYAML",
+    "version": "0.904.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
